@@ -1,7 +1,5 @@
 # GNU/Linux101
 
-## English
-
 ### Training Materials
 
 This game was developed as part of GaziSiber's GNU/Linux101 training program. Video lessons covering fundamental concepts, terminal usage, and puzzle solutions are available on YouTube.
